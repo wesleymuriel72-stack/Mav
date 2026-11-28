@@ -1,0 +1,3 @@
+MAC LAUNCHER - projeto completo (Gradle). Compila no GitHub Actions ou no Android Studio.
+No GitHub: envie este MacLauncher.zip (sem descompactar) para a raiz do repositorio
+e crie o arquivo .github/workflows/build.yml com o texto que o Claude enviou no chat.
